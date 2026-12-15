@@ -1,0 +1,108 @@
+const expirationRules = {
+    // Lacteos
+    "leche": { dias: 3, conservacion: "heladera" },
+    "yogur": { dias: 3, conservacion: "heladera" },
+    "yogurt": { dias: 3, conservacion: "heladera" },
+    "queso": { dias: 5, conservacion: "heladera" },
+    "queso cremoso": { dias: 5, conservacion: "heladera" },
+    "queso rallado": { dias: 5, conservacion: "heladera" },
+    "queso crema": { dias: 5, conservacion: "heladera" },
+    "ricota": { dias: 3, conservacion: "heladera" },
+    "crema de leche": { dias: 3, conservacion: "heladera" },
+    "manteca": { dias: 7, conservacion: "heladera" },
+    "margarina": { dias: 30, conservacion: "heladera" },
+    "dulce de leche": { dias: 30, conservacion: "heladera" },
+    "leche abierta": { dias: 3, conservacion: "heladera" },
+    "yogur abierto": { dias: 5, conservacion: "heladera" },
+    "queso en fetas": { dias: 5, conservacion: "heladera" },
+
+    // Fiambres y embutidos
+    "jamon cocido": { dias: 3, conservacion: "heladera" },
+    "jamon": { dias: 3, conservacion: "heladera" },
+    "salame": { dias: 7, conservacion: "heladera" },
+    "mortadela": { dias: 3, conservacion: "heladera" },
+    "panceta": { dias: 3, conservacion: "heladera" },
+    "salchichas": { dias: 3, conservacion: "heladera" },
+
+    // Carnes y pescados
+    "pollo cocido": { dias: 3, conservacion: "heladera" },
+    "carne cocida": { dias: 3, conservacion: "heladera" },
+    "carne vacuna cocida": { dias: 3, conservacion: "heladera" },
+    "carne picada cocida": { dias: 3, conservacion: "heladera" },
+    "cerdo cocido": { dias: 3, conservacion: "heladera" },
+    "pescado cocido": { dias: 3, conservacion: "heladera" },
+    "atun abierto": { dias: 2, conservacion: "heladera" },
+    "huevo duro": { dias: 7, conservacion: "heladera" },
+    "pollo crudo": { dias: 2, conservacion: "heladera" },
+    "carne vacuna cruda": { dias: 3, conservacion: "heladera" },
+    "carne picada cruda": { dias: 2, conservacion: "heladera" },
+    "pescado crudo": { dias: 2, conservacion: "heladera" },
+
+    // Comidas preparadas
+    "sobras": { dias: 3, conservacion: "heladera" },
+    "pizza": { dias: 3, conservacion: "heladera" },
+    "empanadas": { dias: 3, conservacion: "heladera" },
+    "tarta": { dias: 3, conservacion: "heladera" },
+    "milanesas cocidas": { dias: 3, conservacion: "heladera" },
+    "arroz cocido": { dias: 3, conservacion: "heladera" },
+    "fideos cocidos": { dias: 3, conservacion: "heladera" },
+    "pure de papa": { dias: 3, conservacion: "heladera" },
+    "sopa": { dias: 3, conservacion: "heladera" },
+    "guiso": { dias: 3, conservacion: "heladera" },
+    "salsa": { dias: 3, conservacion: "heladera" },
+    "salsa de tomate": { dias: 5, conservacion: "heladera" },
+    "verduras cocidas": { dias: 3, conservacion: "heladera" },
+    "legumbres cocidas": { dias: 3, conservacion: "heladera" },
+
+    // Frutas
+    "frutilla": { dias: 2, conservacion: "heladera" },
+    "frutillas": { dias: 2, conservacion: "heladera" },
+    "sandia cortada": { dias: 3, conservacion: "heladera" },
+    "melon cortado": { dias: 3, conservacion: "heladera" },
+    "anana cortada": { dias: 3, conservacion: "heladera" },
+    "manzana cortada": { dias: 3, conservacion: "heladera" },
+    "banana cortada": { dias: 2, conservacion: "heladera" },
+    "durazno cortado": { dias: 3, conservacion: "heladera" },
+    "uva": { dias: 5, conservacion: "heladera" },
+    "naranja": { dias: 14, conservacion: "alacena" },
+    "limon": { dias: 21, conservacion: "alacena" },
+    "pera": { dias: 5, conservacion: "alacena" },
+
+    // Verduras
+    "lechuga": { dias: 3, conservacion: "heladera" },
+    "tomate cortado": { dias: 3, conservacion: "heladera" },
+    "zanahoria cortada": { dias: 5, conservacion: "heladera" },
+    "pepino cortado": { dias: 3, conservacion: "heladera" },
+    "cebolla cortada": { dias: 7, conservacion: "heladera" },
+    "morron cortado": { dias: 4, conservacion: "heladera" },
+    "espinaca": { dias: 3, conservacion: "heladera" },
+    "brocoli cocido": { dias: 3, conservacion: "heladera" },
+    "zapallo cocido": { dias: 3, conservacion: "heladera" },
+    "papa cocida": { dias: 3, conservacion: "heladera" },
+    "zanahoria cocida": { dias: 3, conservacion: "heladera" },
+    "zanahoria": { dias: 14, conservacion: "heladera" },
+    "cebolla": { dias: 30, conservacion: "alacena" },
+    "papa": { dias: 30, conservacion: "alacena" },
+    "brocoli": { dias: 5, conservacion: "heladera" },
+
+    // Alacena
+    "arroz": { dias: 180, conservacion: "alacena" },
+    "fideos secos": { dias: 180, conservacion: "alacena" },
+    "harina": { dias: 90, conservacion: "alacena" },
+    "azucar": { dias: 365, conservacion: "alacena" },
+    "lentejas secas": { dias: 180, conservacion: "alacena" },
+    "garbanzos secos": { dias: 180, conservacion: "alacena" },
+    "avena": { dias: 90, conservacion: "alacena" },
+
+    // Otros
+    "hummus": { dias: 4, conservacion: "heladera" },
+    "guacamole": { dias: 2, conservacion: "heladera" },
+    "mayonesa abierta": { dias: 30, conservacion: "heladera" },
+    "mermelada abierta": { dias: 30, conservacion: "heladera" },
+    "aceitunas abiertas": { dias: 14, conservacion: "heladera" },
+    "leche vegetal": { dias: 5, conservacion: "heladera" },
+    "jugo natural": { dias: 3, conservacion: "heladera" },
+    "jugo abierto": { dias: 5, conservacion: "heladera" }
+};
+
+module.exports = expirationRules;

@@ -1,0 +1,153 @@
+
+.admin-panel {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 25px;
+  background: #386641;
+  color: white;
+  border-radius: 18px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.admin-header nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.admin-header a {
+  color: white;
+  text-decoration: none;
+}
+
+.admin-bienvenida {
+  margin: 30px 0;
+}
+
+.admin-estadisticas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.admin-estadisticas article {
+  padding: 25px;
+  background: #f1f6ed;
+  border-radius: 15px;
+  color: #386641;
+}
+
+.admin-estadisticas strong {
+  font-size: 35px;
+}
+
+.admin-listado,
+.admin-formulario {
+  background: white;
+  color: #333;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #0000000d;
+  margin-bottom: 25px;
+}
+
+.admin-panel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 10px 0 20px;
+}
+
+.admin-tabla-contenedor {
+  overflow-x: auto;
+}
+
+.admin-tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-tabla th,
+.admin-tabla td {
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-tabla th {
+  background: #f1f6ed;
+  color: #386641;
+}
+
+.admin-panel button {
+  background: #386641;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-panel button:hover {
+  opacity: 0.85;
+}
+
+.admin-acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-panel .admin-eliminar {
+  background: #c94c4c;
+}
+
+.admin-rol {
+  background: #e8f0e3;
+  color: #386641;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.admin-mensaje {
+  padding: 15px;
+  background: #f1f6ed;
+  color: #386641;
+  border-radius: 8px;
+}
+
+.admin-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .admin-panel {
+    padding: 15px;
+  }
+
+  .admin-estadisticas {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-tabla {
+    min-width: 600px;
+  }
+}

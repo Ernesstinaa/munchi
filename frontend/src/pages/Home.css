@@ -1,0 +1,345 @@
+
+.home-page {
+  min-height: 100vh;
+  background-color: #fdf5f8;
+  color: #44333c;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background-color: white;
+  gap: 20px;
+}
+
+.home-logo {
+  font-size: 34px;
+  font-weight: bold;
+  color: #e879a8;
+  text-decoration: none;
+}
+
+.home-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.home-nav a {
+  text-decoration: none;
+  color: #44333c;
+  font-weight: bold;
+}
+
+.home-page .home-btn {
+  display: inline-block;
+  background-color: #b94b7b;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.home-page .home-btn:hover {
+  background-color: #a43d6a;
+}
+
+.home-btn-secondary {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 1px solid #d96396;
+  color: #a43d6a;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-btn-secondary:hover {
+  background-color: #f5dce8;
+}
+
+/* Presentación principal */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 90px 8%;
+  background: linear-gradient(
+    135deg,
+    #fdf5f8,
+    #f5dce8
+  );
+}
+
+.home-etiqueta {
+  display: inline-block;
+  background-color: white;
+  color: #a43d6a;
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.home-hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.home-hero p {
+  color: #806b77;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* Ilustración de la heladera */
+
+.home-hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-fridge {
+  width: 250px;
+  padding: 18px;
+  background-color: white;
+  border: 4px solid #e879a8;
+  border-radius: 30px;
+  box-shadow: 15px 20px 0 #ecc0d4;
+  transform: rotate(3deg);
+}
+
+.home-fridge-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5dce8;
+  height: 90px;
+  border-radius: 15px;
+  margin-bottom: 12px;
+  font-size: 35px;
+}
+
+.home-fridge-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+  background-color: #fdf5f8;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 35px;
+}
+
+.home-fridge strong {
+  display: block;
+  text-align: center;
+  color: #d96396;
+  font-size: 24px;
+  margin-top: 15px;
+}
+
+/* Beneficios */
+
+.home-beneficios {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.home-beneficios h2,
+.home-como-funciona h2,
+.home-cta h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.home-section-subtitle {
+  color: #806b77;
+  line-height: 1.6;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.home-card {
+  background-color: white;
+  padding: 35px 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.home-card:hover {
+  transform: translateY(-5px);
+}
+
+.home-card-icon {
+  display: block;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.home-card h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.home-card p {
+  color: #806b77;
+  line-height: 1.7;
+}
+
+/* Cómo funciona */
+
+.home-como-funciona {
+  background-color: white;
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.home-pasos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.home-pasos article {
+  padding: 20px;
+}
+
+.home-pasos span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  background-color: #b94b7b;
+  color: white;
+  border-radius: 50%;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.home-pasos h3 {
+  margin-bottom: 12px;
+}
+
+.home-pasos p {
+  color: #806b77;
+  line-height: 1.6;
+}
+
+/* Llamado a la acción */
+
+.home-cta {
+  background-color: #f5dce8;
+  text-align: center;
+  padding: 65px 8%;
+}
+
+.home-cta p {
+  color: #806b77;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Footer */
+
+.home-footer {
+  padding: 35px 8%;
+  text-align: center;
+  background-color: white;
+}
+
+.home-footer h2 {
+  color: #e879a8;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.home-footer p {
+  color: #806b77;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 60px 5%;
+  }
+
+  .home-hero p {
+    margin: auto;
+  }
+
+  .home-hero-actions {
+    justify-content: center;
+  }
+
+  .home-hero-visual {
+    margin-top: 20px;
+  }
+
+  .home-cards,
+  .home-pasos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .home-header {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .home-nav {
+    gap: 15px;
+    font-size: 13px;
+  }
+
+  .home-page .home-btn {
+    padding: 12px 18px;
+  }
+
+  .home-beneficios,
+  .home-como-funciona {
+    padding: 45px 5%;
+  }
+
+  .home-fridge {
+    width: 210px;
+  }
+
+  .home-beneficios h2,
+  .home-como-funciona h2,
+  .home-cta h2 {
+    font-size: 26px;
+  }
+}
