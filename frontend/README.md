@@ -1,56 +1,24 @@
-Funcionalidades
+ Final de Aplicaciones Híbridas
 
- Usuarios
-- Registro de usuarios.
-- Inicio y cierre de sesión.
-- Autenticación mediante JSON Web Token (JWT).
-- Contraseñas protegidas mediante bcrypt.
-- Rutas protegidas para usuarios autenticados.
-Alimentos
-- Registrar alimentos.
-- Consultar los alimentos guardados.
-- Editar y eliminar alimentos.
-- Asignar categorías.
-- Indicar cantidad y tipo de conservación.
-- Registrar fechas de vencimiento.
-- Estimar automáticamente el vencimiento de determinados alimentos.
-- Identificar alimentos vencidos, próximos a vencer y en buen plazo.
-- Filtrar y buscar alimentos.
+Alumna:Ernestina Splendiani  
+Institución: Escuela Da Vinci  
+Año: 2026
 
-Categorías
-- Crear categorías.
-- Consultar categorías.
-- Modificar categorías.
-- Eliminar categorías.
-- Evitar eliminar categorías que tengan alimentos asociados.
+Descripción del proyecto
 
-Tecnologías utilizadas
+Munchi es una aplicación web desarrollada para facilitar
+la organización de los alimentos del hogar, controlar
+sus fechas de vencimiento y reducir el desperdicio
+de comida.
 
-Frontend
-- React
-- JavaScript
-- Vite
-- React Router DOM
-- CSS
-- Context API
-- Hooks de React (`useState`, `useEffect`)
+Permite registrar alimentos, administrar categorías,
+consultar cantidades y visualizar alertas de vencimiento.
 
-Backend
-- Node.js
-- Express
-- JavaScript
-- MongoDB
-- Mongoose
-- JSON Web Token (JWT)
-- bcryptjs
-- CORS
-- dotenv
+La aplicación cuenta con un FrontOffice para los usuarios
+y un BackOffice para la administración de cuentas.
 
+Enlaces del proyecto
 
-Requisitos previos
-
-Para ejecutar el proyecto se necesita:
-
-- Node.js y npm.
-- Una base de datos MongoDB.
-- Una conexión a MongoDB Atlas o una instancia local de MongoDB.
+- Aplicación web: https://munchi-eight.vercel.app
+- API REST: https://munchi-e97v.onrender.com
+- GitHub: https://github.com/Ernesstinaa/munchi
